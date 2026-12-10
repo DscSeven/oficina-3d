@@ -1,5 +1,5 @@
 /* Service worker da Oficina de Ideias 3D. A versão muda sozinha a cada build. */
-const VERSAO = 'oficina3d-d87332e9aa';
+const VERSAO = 'oficina3d-1eca7f5490';
 const BASE = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png'];
 /* bibliotecas de fora: guardadas logo, para criar modelos 3D sem internet */
 const FORA = [
